@@ -1,0 +1,8 @@
+[project]
+name = "agenteval-ci"
+version = "0.1.0"
+description = "Deterministic evaluation harness for AI release-risk agents"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
